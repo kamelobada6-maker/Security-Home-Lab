@@ -76,6 +76,7 @@ A collection of the security tools included in the lab, with a brief
 description of their purpose and current status.
 
 ### 🌐 Lab Architecture
+![Security Home-Lab Architecture](lab-architecture.png.jpeg)
 
 A visual overview of the lab environment, showing its main components
 and how they relate to one another.
@@ -115,4 +116,4 @@ cybersecurity and my commitment to continuous improvement.
 *Learning · Practice · Documentation · Growth*
 ## 🌐 Lab Architecture
 
-![Security Home-Lab Architecture](lab-architecture.png)
+
