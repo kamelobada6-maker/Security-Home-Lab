@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.swp
+*.vdi
+*.vmdk
+*.ova
+*.iso
+*.qcow2
+*.log
+*.env
+*.pem
+*.key
