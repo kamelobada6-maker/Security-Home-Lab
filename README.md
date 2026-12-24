@@ -113,3 +113,6 @@ cybersecurity and my commitment to continuous improvement.
 
 **Security Home-Lab**  
 *Learning · Practice · Documentation · Growth*
+## 🌐 Lab Architecture
+
+![Security Home-Lab Architecture](lab-architecture.png)
