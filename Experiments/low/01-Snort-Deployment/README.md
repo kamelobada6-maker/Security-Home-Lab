@@ -38,8 +38,7 @@ The objectives of this experiment were to
 
 ## 1. Environment Documentation
 
-The following screenshots show the virtual machines
-included in the experiment.
+The following screenshots show Internal Network Setup:
 
 ![Environment Screenshot](figure-02.png)
 
