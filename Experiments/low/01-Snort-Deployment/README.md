@@ -52,31 +52,61 @@ The following screenshots show Internal Network Setup:
 
 *Figure 4 — Lab environment screenshot.*
 
-## 2. Deployment
 
-The initial deployment was documented through the
-following terminal screenshots.
+
+#Installation & Configuration
+To download snort put
+
+ 
+sudo apt-get update
+sudo apt-get install snort -y
+
+you most go to
+ 
+sudo nano /etc/snort/snort.conf
+
+
+and thin chage the ip to home network
+.
 
 ![Deployment Screenshot](figure-05.png)
 
 *Figure 5 — Deployment terminal output.*
 
+
+
+Test and validate the Snort configuration file:
+sudo snort -T -i enp0s8 -c /etc/snort/snort.conf3
+
+the results
+
 ![Configuration Screenshot](figure-06.png)
 
-*Figure 6 — Configuration documentation.*
+*Figure 6 — Test and validate the Snort configuration file
 
-## 3. Monitoring and Observations
 
-The screenshots below record the terminal output
-collected during the experiment.
+##	Custom Rule Writing
+Create the first custom detection rule:
+
+2.	sudo nano /etc/snort/rules/local.rules
+
+
 
 ![Monitoring Screenshot](figure-07.png)
 
-*Figure 7 — Monitoring session output.*
+*Figure 7 — first custom detection rule
+
+
+Commands Executed on Kali Linux (Attacker)
+•	Send ICMP echo requests to trigger the alert:
+ping 172.30.2.100
+
 
 ![Observation Screenshot](figure-08.png)
 
-*Figure 8 — Recorded observations.*
+
+Run Snort to monitor live traffic:
+sudo snort -i enp0s8 -A console -c /etc/snort/snort.conf
 
 ![Result Screenshot](figure-09.png)
 
